@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview a commercial battery storage enquiry for a New Zealand site.">
+  <link rel="icon" href="../assets/fox-mark.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <title>Commercial storage enquiries | FOX Energy NZ</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-layout">
+      <a class="wordmark" href="../" aria-label="FOX Energy NZ home">
+        <span class="wordmark-name">Fox<span aria-hidden="true">.</span></span>
+        <span class="wordmark-location">Energy NZ</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../#backup" class="nav-detail">Backup demo</a>
+        <a href="../">Home batteries</a>
+        <a href="./" aria-current="page" class="nav-detail">For business</a>
+      </nav>
+      <a class="button button-small" href="#site-enquiry">Check a site</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="business-hero">
+      <div class="frame business-hero-layout">
+        <div>
+          <h1 class="hero-title">
+            <span>Storage for</span>
+            <span>your site.</span>
+          </h1>
+          <p>Commercial battery storage sized around your load, supply and backup needs.</p>
+          <a class="button" href="#site-enquiry">Check a site</a>
+        </div>
+        <figure class="business-photo">
+          <img src="../assets/power-beast.webp" alt="Fox ESS H3 Plus inverter and Power Beast CQ7 battery stacks." width="940" height="782" fetchpriority="high">
+          <figcaption>Fox ESS H3 Plus with CQ7 batteries</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section business-consider" aria-labelledby="consider-title">
+      <div class="frame consider-layout">
+        <h2 id="consider-title">Start with<br>the load.</h2>
+        <dl class="product-spec business-spec">
+          <div><dt>Reduce peaks</dt><dd>Check when peaks happen and whether the tariff includes a demand charge.</dd></div>
+          <div><dt>Use on-site solar</dt><dd>Match surplus daytime generation to the hours your site needs it.</dd></div>
+          <div><dt>Back up key loads</dt><dd>Identify the equipment that must stay on and for how long.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section enquiry-section" id="site-enquiry" aria-labelledby="site-enquiry-title">
+      <div class="frame enquiry-layout">
+        <div>
+          <h2 id="site-enquiry-title">Tell us about<br>the site.</h2>
+          <p>A local assessment would use your meter data and site requirements to check sizing, installation and network approval.</p>
+        </div>
+        <div class="enquiry-panel">
+          <form method="dialog" data-enquiry="business" aria-describedby="demo-note">
+            <p class="demo-note" id="demo-note">Prototype. Use sample details. Your enquiry stays in this tab.</p>
+            <fieldset class="form-fields" disabled>
+              <label>
+                <span>Site region</span>
+                <select name="region" required data-sample="Christchurch / Canterbury">
+                  <option value="">Choose a region</option>
+                  <option>Auckland</option>
+                  <option>Christchurch / Canterbury</option>
+                  <option>Elsewhere in New Zealand</option>
+                </select>
+              </label>
+              <label>
+                <span>Property type</span>
+                <select name="site" required data-sample="Warehouse / logistics">
+                  <option value="">Choose a property type</option>
+                  <option>Warehouse / logistics</option>
+                  <option>Retail / hospitality</option>
+                  <option>Manufacturing</option>
+                  <option>Other commercial site</option>
+                </select>
+              </label>
+              <label>
+                <span>Main objective</span>
+                <select name="priority" required data-sample="Reduce peak demand">
+                  <option value="">Choose an objective</option>
+                  <option>Reduce peak demand</option>
+                  <option>Use more on-site solar</option>
+                  <option>Back up critical loads</option>
+                  <option>Explore options</option>
+                </select>
+              </label>
+              <label>
+                <span>Work email</span>
+                <input type="email" name="email" placeholder="alex@example.test" maxlength="160" autocomplete="off" required data-sample="alex@example.test">
+              </label>
+              <label class="field-wide">
+                <span>Half-hourly meter data</span>
+                <select name="meter" required data-sample="Available for assessment">
+                  <option value="">Choose an option</option>
+                  <option>Available for assessment</option>
+                  <option>Could request it</option>
+                  <option>Unsure</option>
+                </select>
+              </label>
+              <div class="actions form-actions">
+                <button type="submit" class="button">Preview site enquiry</button>
+                <button type="button" class="text-link" data-sample-button>Use sample details</button>
+              </div>
+            </fieldset>
+            <noscript><p>Enable JavaScript to try the enquiry preview.</p></noscript>
+          </form>
+          <div class="enquiry-result" data-enquiry-result hidden>
+            <h3 tabindex="-1">Commercial enquiry preview</h3>
+            <dl></dl>
+            <p class="demo-note">Demo complete. These details stay in this tab.</p>
+            <button class="text-link" type="button" data-edit-enquiry>Edit details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-layout">
+      <p><strong>FOX Energy NZ</strong> <span>Website prototype</span></p>
+      <a href="../">Home batteries and backup</a>
+    </div>
+  </footer>
+</body>
+</html>

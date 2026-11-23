@@ -1,0 +1,53 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("./barlow-condensed.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./dm-sans.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --display-font: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body-font: "DM Sans", system-ui, sans-serif;
+  --ink: #111316;
+  --cover: #0c1015;
+  --night: #13171c;
+  --night-raised: #1c2228;
+  --night-hover: #282f35;
+  --rail: #343d47;
+  --paper: #f6f5f1;
+  --white: #fffdf9;
+  --mild: #c0c5cb;
+  --faint: #a3aab1;
+  --ink-faded: #4e555a;
+  --hairline: #cbc9c2;
+  --hot: #ff7647;
+  --hot-hover: #ff926d;
+  --hot-active: #f16032;
+  --hot-deep: #a72c12;
+  --dark-text: #171210;
+  --transparent: transparent;
+  --cover-transparent: rgb(12 16 21 / 0%);
+  --cover-soft: rgb(12 16 21 / 24%);
+  --cover-dim: rgb(12 16 21 / 68%);
+  --cover-deep: rgb(12 16 21 / 92%);
+  --glow-soft: rgb(255 118 71 / 12%);
+  --product-field: #dcdedb;
+  --product-light: #fdfcf9;
+  --shadow: rgb(8 13 17 / 18%);
+  --content-width: 78rem;
+  --gutter: clamp(1.125rem, 4.5vw, 4.25rem);
+  --section-pad: clamp(3rem, 8vw, 7.5rem);
+  --section-gap: clamp(2rem, 6vw, 6rem);
+  --control-radius: 0.35rem;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --focus-line: var(--hot-deep);
+}
