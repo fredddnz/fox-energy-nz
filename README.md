@@ -1,8 +1,22 @@
 # FOX Energy NZ
 
-A static website prototype for home battery backup and commercial energy storage enquiries in New Zealand. [Open the website](https://fredddnz.github.io/fox-energy-nz/).
+**What stays on during a power cut?** Switch the same street between grid power and battery backup, then explore the questions a household or business would need to answer.
 
-Switch between **Grid on** and **Power cut** to see the same street in both scenarios. The home and commercial enquiry forms provide sample details and show a preview in the current browser tab.
+**[Try the backup demo](https://fredddnz.github.io/fox-energy-nz/#backup)** · [Home enquiry](https://fredddnz.github.io/fox-energy-nz/) · [Business enquiry](https://fredddnz.github.io/fox-energy-nz/business/)
+
+**My role** · [Fucheng Zheng](https://github.com/fredddnz) · Interactive website prototype  
+I designed two enquiry paths and used AI-assisted development to build the shared interaction. A household can choose what it wants to keep running. A business can describe its site, peak demand priorities and metering information.
+
+| Grid on | Power cut |
+| --- | --- |
+| [![Illustration of the street with grid power](assets/neighbourhood-grid.webp)](https://fredddnz.github.io/fox-energy-nz/) | [![Illustration of the street during an outage](assets/neighbourhood-blackout.webp)](https://fredddnz.github.io/fox-energy-nz/#backup) |
+
+## Try the prototype
+
+1. Select **Grid on** and **Power cut**. Watch the street, battery status and power flow change together. The illustration shows selected circuits on backup.
+2. Choose **Use sample details**, then **Preview enquiry**. Compare that summary with **Preview site enquiry** on the business page.
+
+The [shared JavaScript](assets/site.js) updates both sets of controls, respects reduced motion and keeps the enquiry in the current tab. The prototype sends no leads and produces no quote or site-specific sizing.
 
 ## Run locally
 
